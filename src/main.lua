@@ -23,14 +23,17 @@ return function(args)
   local arg, opts = parser:parse(args)
   if #arg == 0 then
     parser:opterr('the command is required')
-    return true
+    return
   end
 
-  local f = cmds[arg[1]]
+  local cmd = table.remove(arg, 1)
+  local f = cmds[cmd]
   if not f then
-    parser:opterr(string.format('unknown command %q', arg[1]))
-    return true
+    parser:opterr(string.format('unknown command %q', cmd))
+    return
   end
 
-  return f(arg, opts)
+  return f(arg, opts, function(msg, ...)
+    parser:opterr(string.format(msg, ...))
+  end)
 end
