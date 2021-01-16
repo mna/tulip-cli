@@ -16,6 +16,7 @@ dependencies = {
    "luaposix 35.0-1",
    "luashell 0.4-1",
    "optparse 1.4-1",
+   "xpgsql 0.5-1",
 }
 build = {
    type = "builtin",
