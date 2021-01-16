@@ -1,5 +1,6 @@
 package = "tulip-cli"
 version = "0.0.2-2"
+rockspec_format = "3.0"
 source = {
    url = "git+ssh://git@git.sr.ht/~mna/tulip-cli"
 }
