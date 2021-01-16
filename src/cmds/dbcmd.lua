@@ -45,7 +45,7 @@ local function dbreset(args, opts, errf)
   local _, _ = args, errf
 
   local maindb = os.getenv('PGDATABASE')
-  local tempdb = 'test' .. maindb .. utils.random_string(12)
+  local tempdb = 'test' .. maindb .. string.lower(utils.random_string(12))
 
   utils.log([[
 > about to reset database %s, all data will be lost
