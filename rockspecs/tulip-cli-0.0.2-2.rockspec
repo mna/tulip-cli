@@ -1,5 +1,5 @@
 package = "tulip-cli"
-version = "0.0.2-1"
+version = "0.0.2-2"
 source = {
    url = "git+ssh://git@git.sr.ht/~mna/tulip-cli"
 }
@@ -11,6 +11,8 @@ description = {
 }
 dependencies = {
    "lua >= 5.3, < 5.5",
+   "mna/luapgsql	1.6.1-1",
+
    "base64 1.5-3",
    "luaposix 35.0-1",
    "luashell 0.4-1",
