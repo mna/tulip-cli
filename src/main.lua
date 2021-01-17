@@ -1,5 +1,5 @@
 local OptionParser = require 'optparse'
-local VERSION = "0.0.1"
+local VERSION = "0.0.4"
 
 local help = string.format([[
 tulip-cli v%s

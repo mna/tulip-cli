@@ -169,7 +169,7 @@ Execute the following
   cd %s
   direnv allow .
 to enable the environment configuration, and
-  docker-compose up
+  docker-compose up --build
 to build and start the postgresql database.
 ]], base, luaver, dir)
 end
