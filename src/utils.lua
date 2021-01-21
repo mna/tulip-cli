@@ -1,7 +1,7 @@
 local base64 = require 'base64'
 
 local rand = assert(io.open('/dev/urandom', 'r'))
-local enc = base64.makeencoder('.', '_', '-')
+local enc = base64.makeencoder('_', '_', '_')
 
 local M = {}
 
