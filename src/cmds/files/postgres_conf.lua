@@ -42,6 +42,6 @@ listen_addresses = '*'
 
 timezone = 'UTC'
 
-shared_preload_libraries = 'pg_cron, pllua'
+shared_preload_libraries = 'pg_cron'
 cron.database_name = 'postgres'
 ]]
